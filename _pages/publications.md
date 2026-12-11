@@ -14,7 +14,7 @@ author_profile: true
   <!-- <ol id="pubList" style="padding-left: 20px;"> -->
   
   <li style="margin-bottom: 20px;">
-    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7230357" target="_blank" style="font-weight: bold; text-decoration: none;">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a><br>
+    <a href="https://arxiv.org/abs/2612.16261" target="_blank" style="font-weight: bold; text-decoration: none;">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a><br>
     R. Oliv&eacute;, J. P&eacute;rez-Riguero, G. Victor Guinea, and <strong>N. Cohen</strong>, <em>Under review</em>, 2026
   </li>
 
