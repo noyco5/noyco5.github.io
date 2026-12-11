@@ -14,6 +14,11 @@ author_profile: true
   <!-- <ol id="pubList" style="padding-left: 20px;"> -->
   
   <li style="margin-bottom: 20px;">
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7230357" target="_blank" style="font-weight: bold; text-decoration: none;">Spider silk fibers: A unified micromechanical framework across molecular alignments and species</a><br>
+    R. Oliv&eacute;, J. P&eacute;rez-Riguero, G. Victor Guinea, and <strong>N. Cohen</strong>, <em>Under review</em>, 2026
+  </li>
+
+  <li style="margin-bottom: 20px;">
     <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7230357" target="_blank" style="font-weight: bold; text-decoration: none;">Helical fiber-embedded composites: a strategy to decouple and program mechanical responses under different loading modes</a><br>
     G. Priebatch, N. Bouklas, and <strong>N. Cohen</strong>, <em>Under review</em>, 2026
   </li>
